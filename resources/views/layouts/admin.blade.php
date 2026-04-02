@@ -76,16 +76,10 @@
                                 <li><a href="{{ url('dashboard/user') }}"><i class="fas fa-user-circle"></i> Users</a>
                                 </li>
                             @endif
-                            @if (Auth::user()->role <= '2')
-                                <li><a href="{{ url('dashboard/banner') }}"><i class="fas fa-images"></i> Banner</a>
-                                </li>
-                            @endif
-                            @if (Auth::user()->role == '1')
-                                <li><a href="{{ url('dashboard/recycle') }}"><i class="fas fa-trash"></i> Recycle</a>
-                                </li>
-                            @endif
+
+
                             <li><a href="#"><i class="fas fa-comments"></i> Contact Message</a></li>
-                            <li><a href="#"><i class="fas fa-globe"></i> Live Site</a></li>
+
                             <li><a href="{{ route('logout') }}"
                                     onclick="event.preventDefault(); document.getElementById('frm-logout').submit();"><i
                                         class="fas fa-sign-out-alt"></i> Logout</a></li>
@@ -111,16 +105,7 @@
         </div>
     </section>
     <footer>
-        <div class="container-fluid footer_part">
-            <div class="row">
-                <div class="col-md-2"></div>
-                <div class="col-md-10 copyright">
-                    <p>Copyright &copy; 2024 | All rights reserved by Dashboard | Development By <a
-                            href="https://webdeveloperprianka.netlify.app/">Fatema Akther Prianka</a></p>
-                </div>
-                <div class="clr"></div>
-            </div>
-        </div>
+
     </footer>
     <script src="{{ asset('contents_main/admin') }}/js/jquery-3.6.0.min.js"></script>
     <script src="{{ asset('contents_main/admin') }}/js/bootstrap.bundle.min.js"></script>
